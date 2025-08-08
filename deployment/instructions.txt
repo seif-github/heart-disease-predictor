@@ -1,0 +1,13 @@
+# Install ngrok (one-time setup)
+# Download from https://ngrok.com/download
+
+# 1. Run Streamlit app in background
+streamlit run ui/app.py
+
+# 2. Start ngrok tunnel (in new terminal)
+ngrok http (port)
+
+# Note: Free ngrok URLs expire after 2 hours
+
+My Ngrok link to access the live app:
+https://73f7380b2081.ngrok-free.app/
